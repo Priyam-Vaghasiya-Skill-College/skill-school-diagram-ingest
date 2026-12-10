@@ -1,0 +1,6 @@
+{
+  "name": "Skill School — Gujarat Board Class 12 Commerce",
+  "description": "Free live classes, recorded lectures, study material, and exam papers for Gujarat Board Class 12 Commerce students by Skill.College.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

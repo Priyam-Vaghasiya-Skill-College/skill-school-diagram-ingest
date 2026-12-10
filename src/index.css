@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: 'Montserrat', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-brand-blue: #3B82F6;
+  --color-brand-red: #EA4335;
+  --color-brand-green: #34A853;
+  --color-brand-yellow: #FBBC05;
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 700;
+}
+
+:lang(gu) {
+  font-family: 'Anek Gujarati', sans-serif;
+}
+
+:lang(gu) h1,
+:lang(gu) h2,
+:lang(gu) h3,
+:lang(gu) h4,
+:lang(gu) .font-heading {
+  font-family: 'Anek Gujarati', sans-serif;
+}
